@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --primary: #5b6bff;
+  --primary-dark: #3d47d9;
+  --ink-900: #0f172a;
+  --ink-700: #334155;
+  --ink-500: #64748b;
+  --surface: #ffffff;
+  --surface-alt: #f5f7ff;
+  --border: #e2e8f0;
+}
+
+body {
+  margin: 0;
+  background: #f8fafc;
+  color: var(--ink-900);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}

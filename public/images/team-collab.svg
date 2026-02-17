@@ -1,0 +1,18 @@
+<svg width="720" height="520" viewBox="0 0 720 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Team che collabora su un progetto">
+  <defs>
+    <linearGradient id="team" x1="0" y1="0" x2="720" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1F5F9"/>
+      <stop offset="1" stop-color="#E0E7FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="42" fill="url(#team)"/>
+  <rect x="96" y="96" width="528" height="156" rx="28" fill="#FFFFFF"/>
+  <circle cx="170" cy="174" r="48" fill="#C7D2FE"/>
+  <circle cx="330" cy="174" r="52" fill="#FDE68A"/>
+  <circle cx="490" cy="174" r="48" fill="#FBCFE8"/>
+  <rect x="96" y="280" width="528" height="170" rx="32" fill="#FFFFFF"/>
+  <rect x="140" y="320" width="220" height="22" rx="11" fill="#E2E8F0"/>
+  <rect x="140" y="356" width="280" height="18" rx="9" fill="#CBD5F5"/>
+  <rect x="140" y="388" width="200" height="18" rx="9" fill="#E2E8F0"/>
+  <rect x="400" y="320" width="160" height="80" rx="16" fill="#EDE9FE"/>
+</svg>
